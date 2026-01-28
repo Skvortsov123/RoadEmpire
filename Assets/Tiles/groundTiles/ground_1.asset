@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: base
+  m_Name: ground_1
   m_EditorClassIdentifier: 
-  m_Sprite: {fileID: 1181009530, guid: 4a6c6ec92e29ffb9695d849de1f0e4b8, type: 3}
+  m_Sprite: {fileID: 1715658734, guid: 4a6c6ec92e29ffb9695d849de1f0e4b8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
