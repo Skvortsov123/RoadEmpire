@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Npc : MonoBehaviour
 {
-    private float speed = 3;
+    private float speed = 3;	//3
     private PathTracerWrapper ptw;
     private Vector3 targetSquare;    //npc goes to it
 
@@ -50,7 +50,7 @@ public class Npc : MonoBehaviour
 			Vector2Int cordToCheck = new Vector2Int(npcCord.x + directions[i], npcCord.y + directions[i+1]);	//Square coord for testing
 			//Logic
 			bool isClose = Mathf.Abs(ptw.getSquareDistance(npcCord) - ptw.getSquareDistance(cordToCheck)) <= 2;	//Check if sq is close enough to go there, prevent 45 move between walls
-			bool isCloser = minDisCord == null || (ptw.getSquareDistance(cordToCheck) + distanceToPos(cordToCheck) < ptw.getSquareDistance((Vector2Int)minDisCord));	//Check if sq is closer to target than sqMinDis
+			bool isCloser = minDisCord == null || (ptw.getSquareDistance(cordToCheck) + distanceToPos(cordToCheck) < ptw.getSquareDistance((Vector2Int)minDisCord) + distanceToPos((Vector2Int)minDisCord));	//Check if sq is closer to target than sqMinDis'
 			bool isValid = ptw.getSquareDistance(cordToCheck) > -1;
 			if(isClose && isCloser && isValid){
 				minDisCord = cordToCheck;
