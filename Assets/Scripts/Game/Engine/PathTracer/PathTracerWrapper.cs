@@ -37,9 +37,13 @@ public class PathTracerWrapper
     public int getSquareDistance(Vector2Int posToCheck) //Distance to target of algorithm (target: castle)
     {
         Vector2Int pos = posToCheck - (Vector2Int)getBounds().position;
+        Square sq = pt.getSquare(pos.x, pos.y);
         if(pos.x >= 0 && pos.y>= 0 && pos.x < getBounds().size.x && pos.y < getBounds().size.y)
         {
-            return pt.getSquare(pos.x, pos.y).getDistance();
+            if(pt != null && sq != null)
+            {
+                return sq.getDistance();
+            }
         }
         return -1;
     }

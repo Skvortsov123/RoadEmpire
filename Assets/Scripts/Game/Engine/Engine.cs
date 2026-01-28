@@ -4,6 +4,7 @@ public class Engine : MonoBehaviour
 {
     private World world;
     private PathTracerWrapper ptw;
+    private Npc npc;
 
     public void setup()
     {
@@ -11,13 +12,13 @@ public class Engine : MonoBehaviour
         world.setTile(new Vector3Int(-9, 5), 1);
         ptw = new PathTracerWrapper(world);
         ptw.refresh(3);
-        Npc npc = GameObject.Find("npc").GetComponent<Npc>();
-        npc.setPtw(ptw);
+        npc = GameObject.Find("npc").GetComponent<Npc>();
+        npc.init(ptw);
     }
 
     public void onTick()
     {
-        
+        npc.onTick();
     }
 
 }

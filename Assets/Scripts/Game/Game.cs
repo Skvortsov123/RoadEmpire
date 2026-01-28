@@ -17,5 +17,12 @@ public class Game : MonoBehaviour
     void Update()
     {
         engine.onTick();
+
+        Vector3 m = Input.mousePosition;
+        m.z = 0;
+        Vector3 w = Camera.main.ScreenToWorldPoint(m);
+        int npcX = (int)Mathf.Floor(w.x);
+		int npcY = (int)Mathf.Floor(w.y);
+        Debug.Log($"Mouse: {npcX}, {npcY}");
     }
 }
