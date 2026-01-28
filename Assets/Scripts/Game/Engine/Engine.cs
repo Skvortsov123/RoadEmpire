@@ -18,7 +18,10 @@ public class Engine : MonoBehaviour
 
     public void onTick()
     {
-        npc.onTick();
+        if (npc != null && npc.stepMove())
+        {
+            Destroy(npc);
+        }
     }
 
 }
