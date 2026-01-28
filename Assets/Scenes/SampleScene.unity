@@ -162,7 +162,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2.51, y: -2.51}
+  m_AnchoredPosition: {x: -2.45, y: -2.43}
   m_SizeDelta: {x: 1, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &178541642
@@ -2500,12 +2500,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   tiles:
-  - {fileID: 11400000, guid: 8013f94244107ce62a3d133bc46635c6, type: 2}
-  - {fileID: 11400000, guid: b8e4c83df3b0068728c4b870ad404be7, type: 2}
-  - {fileID: 11400000, guid: 5923f6175526e5157bb071d8b1590d44, type: 2}
-  - {fileID: 11400000, guid: 68e1f2353fa296dee892d2307c252bbf, type: 2}
-  - {fileID: 11400000, guid: 84fca0b7667c4294a9f0ee25b1e72dd4, type: 2}
-  - {fileID: 11400000, guid: 71a1800f68811f3b3ba3bf941075d564, type: 2}
+  - {fileID: 11400000, guid: 304da1fb0dde7b5afa888be0f4e0cd96, type: 2}
+  - {fileID: 11400000, guid: 7cee973feca46f450a85a6781c4a5e99, type: 2}
+  - {fileID: 11400000, guid: c382fed952d4ee0b6b9f5c1fabf39087, type: 2}
+  - {fileID: 11400000, guid: 00eca835b7f2b13a2810cb1b68e93df6, type: 2}
+  - {fileID: 11400000, guid: d1a48df00881dab02b6c8fc03aa8a810, type: 2}
+  - {fileID: 11400000, guid: 98a058e2f6379ffa3a41a7869ecf792e, type: 2}
 --- !u!1 &1913690462
 GameObject:
   m_ObjectHideFlags: 0

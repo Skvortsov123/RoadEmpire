@@ -51,6 +51,7 @@ public class Npc : MonoBehaviour
 				sqMinPos = sqrPos;
 			}
 		}	//TODO: if sqMinDis = -1 (not refreshed) then return null
+		print(sqMinPos);
 		return (Vector2Int)sqMinPos;
 	}
 	
