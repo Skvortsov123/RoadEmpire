@@ -41,7 +41,7 @@ public class World : MonoBehaviour
 
     public bool isRoad(TileBase tile)
     {
-        return isSpecificTile(tile, 2);
+        return isSpecificTile(tile, Constants.INDEX_TILE_ROAD);
     }
 
     public bool isRoad(Vector3Int pos)
@@ -49,14 +49,14 @@ public class World : MonoBehaviour
         return isRoad(getTile(pos));
     }
 
-    public bool isCastle(TileBase tile)
+    public bool isBase(TileBase tile)
     {
-        return isSpecificTile(tile, 3);
+        return isSpecificTile(tile, Constants.INDEX_TILE_BASE);
     }
     
-    public bool isCastle(Vector3Int pos)
+    public bool isBase(Vector3Int pos)
     {
-        return isCastle(getTile(pos));
+        return isBase(getTile(pos));
     }
 
     //TODO: loadMap() from disk

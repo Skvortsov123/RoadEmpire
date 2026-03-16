@@ -1,7 +1,8 @@
 using UnityEngine;
 
 public class PathTracerWrapper
-{   //This class connects World and PathTracer for simple interface
+{   //This class connects World and PathTracer for simple interface 
+
     private World world;
     private PathTracer pt;
 
@@ -23,11 +24,11 @@ public class PathTracerWrapper
             {
                 if (world.isRoad(new Vector3Int(world.getBounds().xMin + x, world.getBounds().yMin + y)))
                 {
-                    pt.setRoad(x, y, -1);
+                    pt.setRoad(x, y, Constants.INDEX_PATH_UNDEFINED);
                 }
                 if(world.isSpecificTile(world.getTile(new Vector3Int(world.getBounds().xMin + x, world.getBounds().yMin + y)), target))
                 {
-                    pt.setRoad(x, y, 1);
+                    pt.setRoad(x, y, Constants.INDEX_PATH_TARGET);
                 }
             }
         }

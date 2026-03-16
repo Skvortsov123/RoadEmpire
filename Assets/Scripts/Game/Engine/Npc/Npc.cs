@@ -4,26 +4,34 @@ using System;
 
 public class Npc : MonoBehaviour
 {
+	private Vector3 offsetCord = new Vector3(0.5f, 0.5f);	//So npc moves at middle of the way
     private float speed = 3;	//3
     private PathTracerWrapper ptw;
-    private Vector3 targetSquare;	//npc moves to this target
+    private Vector3 targetCord;	//npc moves to this target
 
 	public void init(PathTracerWrapper ptw)
 	{
 		this.ptw = ptw;
-		targetSquare = (Vector3Int)getClosestCord();
+		targetCord = (Vector3Int)getNpcCord();
 	}
 
 	public bool stepMove()
 	{
-		if(ptw != null && moveTo(targetSquare + new Vector3(0.5f, 0.5f), Time.deltaTime)){	//TODO: closestSquare.getDistance() != -1 -> closestSquare != null
-			targetSquare = (Vector3Int)getClosestCord();
-		}
-		if(ptw.getSquareDistance(getNpcCord()) < ptw.getSquareDistance(new Vector2Int((int)targetSquare.x, (int)targetSquare.y)))
-		{
-			return true; //road finish
+		if(ptw != null && moveTo(targetCord + offsetCord, Time.deltaTime)){	//TODO: closestSquare.getDistance() != -1 -> closestSquare != null
+			refreshTargetCord();
+			if(ptw.getSquareDistance(getNpcCord()) == 1){
+				return true; //road finish
+			}
 		}
 		return false;
+	}
+
+	private void refreshTargetCord()
+	{
+		Vector2Int? closestCord = getClosestCord();
+		if(closestCord != null){
+			targetCord = (Vector3Int)closestCord;
+		}
 	}
 
     private bool moveTo(Vector3 posTarget, float delta) {

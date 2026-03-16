@@ -9,9 +9,9 @@ public class Engine : MonoBehaviour
     public void setup()
     {
         world = gameObject.GetComponentInChildren<World>();
-        world.setTile(new Vector3Int(-9, 5), 1);
+        world.setTile(new Vector3Int(-9, 5), Constants.INDEX_TILE_ROCK);
         ptw = new PathTracerWrapper(world);
-        ptw.refresh(3);
+        ptw.refresh(Constants.INDEX_TILE_BASE);
         npc = GameObject.Find("npc").GetComponent<Npc>();
         npc.init(ptw);
     }
